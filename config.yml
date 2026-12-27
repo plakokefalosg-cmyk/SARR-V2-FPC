@@ -1,0 +1,33 @@
+kick-violations: 15
+max-speed: 1.3        # blocks per movement packet
+max-reach: 4.5
+dig-down-depth: 5     # straight blocks before reaching a base
+base-radius: 10
+storage-chunks: 4
+stash-minutes: 10
+chat-cooldown-ms: 1000
+blocked-words: [kys]
+client-signatures: [larp, meteor, wurst, liquidbounce]   # unverified guess; add what your console logs
+kick-on-signature: false
+item-clear-minutes: 10
+mob-cap: 40
+redstone-limit: 500   # updates per chunk per second
+join-limit: 8         # new players per 10 seconds
+ban-db-url: ""        # jdbc:mysql://host:3306/sarr (same on every server)
+ban-db-user: ""
+ban-db-password: ""
+module: {movement: true, combat: true, blocks: true, chat: true, clients: true, base-hiding: true, deepslate: true, storage-limit: true, antibot: true, antilag: true, shared-bans: true, share-ban: true, antiddos: true, pop: true, stash: true, anti-xray: true, ip-limit: true}
+max-timer: 90
+max-cps: 22
+max-crystal-rate: 12
+max-breaks: 30
+max-places: 15
+ore-alert: 20
+tnt-limit: 30
+ip-connect-limit: 5     # connections per IP per 10 seconds
+max-per-ip: 3           # accounts online per IP
+attack-threshold: 40    # connections per 10s that locks out new players for 60s
+ore-reveal-distance: 1
+afk-minutes: 15
+wurst: {anti-afk: true, auto-fish: true, anti-knockback: true, no-slow: true, no-web: true, fast-ladder: true, criticals: true, boat-fly: true, glide: true, high-jump: true, no-clip: true, derp: true, fast-eat: true, fast-bow: true, command-spam: true, right-click-aura: true}
+ip-exempt: []           # player names or IPs with no account limit
